@@ -1,0 +1,16 @@
+Gerar react com vite:
+
+npm  create vite@latest
+-> nome do projeto
+-> tipo do projeto
+
+Projeto:
+
+src: arquivos do projeto 
+src -> assets: imagens e etc
+src -> pages: páginas do projeto
+src -> pages -> index -> index.jsx: ponto inicial do projeto
+src -> app.jsx: componente react que é chamado pelo index.jsx
+Componetente REACT: Função que dentro tem um return de um html.
+node_modules: dependências do projeto
+
